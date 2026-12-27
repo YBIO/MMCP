@@ -16,13 +16,13 @@ The model is build upon MMDetection please install and build MMDetection first.
 
 ## Data
 Download the required datasets from their official sources. Organize the datasets as follows:
-
+```
 data/
 ├── dataset_name/
 │   ├── train/
 │   ├── val/
 │   └── test/
-
+```
 The model supports FineGrip, SegMunich and ISPRS dataset.
 
 ## Inference
